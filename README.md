@@ -2,7 +2,13 @@
 
 Turn one photo into a character that moves with you in ChatGPT Work. Install the [`avatar-creator` skill](skills/avatar-creator/SKILL.md), share a photo, and let it guide you through the look, motion, checks, and creation. You can make different versions of yourself: everyday, explorer, commander, or an original superhero.
 
-![MYni-Reggae jumping](public-assets/reggae/jumping.gif)
+| MYni-Original | MYni-Reggae | MYni-Explorer |
+| --- | --- | --- |
+| [![MYni-Original motion](public-assets/original/motion.gif)](public-assets/original/motion.gif) | [![MYni-Reggae jumping](public-assets/reggae/jumping.gif)](public-assets/reggae/jumping.gif) | [![MYni-Explorer movement](public-assets/explorer/Sami-Explorer.gif)](public-assets/explorer/Sami-Explorer.gif) |
+
+| MYni-Commander | Dr MYni | MYni-CEO |
+| --- | --- | --- |
+| [![MYni-Commander idle](public-assets/commander/idle.gif)](public-assets/commander/idle.gif) | [![Dr MYni portal jump](public-assets/dr-myni/portal-jump.gif)](public-assets/dr-myni/portal-jump.gif) | [![MYni-CEO motion](public-assets/ceo/motion.gif)](public-assets/ceo/motion.gif) |
 
 ## Start with one photo
 
