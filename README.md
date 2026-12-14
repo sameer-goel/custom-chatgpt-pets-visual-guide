@@ -1,20 +1,48 @@
-# Custom ChatGPT Pets from personal photos
+# Your photo, your animated avatar
 
-This repository documents a repeatable way to turn a reference photograph into an animated ChatGPT Work pet. It targets the Pets v2 sprite format, with nine action loops, sixteen look directions, and 73 populated frames. It records the creative decisions and runs the validator bundled with the installed `work-pets:create-pet` skill. Image generation and the Pets connection are required to make and upload a pet.
+Turn one photo into a character that moves with you in ChatGPT Work. Install the [`avatar-creator` skill](skills/avatar-creator/SKILL.md), share a photo, and let it guide you through the look, motion, checks, and creation. You can make different versions of yourself: everyday, explorer, commander, or an original superhero.
 
-## Start here
+![MYni-Reggae jumping](public-assets/reggae/jumping.gif)
 
-1. Read [the creation workflow](docs/WORKFLOW.md) and [the quality checklist](docs/QA.md).
-2. Keep source photos and generated art in an ignored local `work/<pet-name>/` folder.
-3. Review the [yoga test record](docs/QA.md#yoga-test-outcome-14-december-2026). Structural validation passed, while facial likeness still needs improvement.
-4. Review the [visual blog draft](blog.md), which uses MYni-Reggae as the illustrated example. The yoga test remains in the quality record.
+## Start with one photo
 
-The `work-pets:create-pet` skill and its scripts are installed locally by the Pets plugin. This repository documents their use. It does not vendor them or claim that image generation can be made deterministic.
+You need Codex with the ChatGPT Pets connection and image generation available. The visible character is your **avatar**. “Pets” remains the name of the ChatGPT setting and the underlying tools.
 
-## What can be repeated
+1. Install this repository's [avatar-creator skill](skills/avatar-creator/SKILL.md) with Codex's `$skill-installer` from [`skills/avatar-creator` on GitHub](https://github.com/sameer-goel/custom-chatgpt-pets-visual-guide/tree/main/skills/avatar-creator). Ask Codex to install that GitHub skill path.
 
-The prompts, references, chroma key, frame extraction, composition, checks, reports, and upload sequence can be saved and replayed. Keep approved generated rows, then regenerate only a row that fails. Record input hashes and the exact atlas hash so that a validation result always refers to the bytes uploaded.
+2. Start a new turn, attach a clear photo of yourself, and say:
 
-## Privacy
+   ```text
+   Use $avatar-creator to make an animated avatar from this photo. Keep my real facial details. Guide me through the choices and show the animation before adding it to ChatGPT.
+   ```
 
-Personal source photos, local photo paths, credentials, upload sessions, and working sprite sheets stay out of version control. The `public-assets/` folder contains only generated images selected for the visual blog. Review every added image before publishing future changes.
+3. If the skill needs a choice about the look, outfit, or signature gesture, answer it. The skill asks for a clearer face photo only when needed, prepares a visual brief, generates the animation, checks the result, and adds the avatar after the final file passes validation. Tell it if you want the new avatar selected.
+
+The skill handles the production workflow. You choose what feels like you and review the moving result. Image generation can vary, and a valid animation file alone cannot prove facial likeness.
+
+## What the skill gives you
+
+- **A recognizable face:** it compares the face at portrait size and at the small size used in ChatGPT, watching for changed eyes, beard, hairline, and skin texture.
+- **A character with range:** it maps your idea to nine supported action loops and sixteen look directions, including greetings, jumping, waiting, active work, and review.
+- **Costumes and character ideas:** it can plan alternate looks, tools, multiple arms, and a portal scene within the supported animation format. A lasting costume change needs a separate avatar variant.
+- **Repeatable production:** it saves approved source art, extracts and checks each animation row, assembles the final sheet, validates the exact bytes, and keeps motion previews for review. A failed row can be repaired without starting every row again.
+
+| MYni-Reggae | MYni-Explorer | MYni-Commander |
+| --- | --- | --- |
+| ![MYni-Reggae portrait](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer portrait](public-assets/explorer/Sami-Explorer.png) | ![MYni-Commander portrait](public-assets/commander/portrait.png) |
+| [Blink](public-assets/reggae/Idle.gif) | [Movement](public-assets/explorer/Sami-Explorer.gif) | [Idle](public-assets/commander/idle.gif) |
+
+## Why this exists
+
+In [“I and I” on Medium](https://medium.com/@inner-intelligence.org/just-do-227e1023e304), Sameer calls MYNI “My Digital Avatar” and invites readers to begin with one photo and a simple prompt. The article connects seeing your own face in a digital companion with attention to your choices and actions. This repository turns that invitation into an installable, guided creation workflow. It creates a visual avatar; it does not claim to model your mind or make decisions as you.
+
+## Go deeper
+
+- [Visual avatar guide](blog.md): MYni-Reggae from portrait to motion.
+- [Production workflow](docs/WORKFLOW.md): the repeatable steps behind the skill.
+- [Quality record](docs/QA.md): what passed, what remains imperfect, and the independent yoga-photo test.
+- [Superhero example](skills/avatar-creator/references/hero-variants.md): costumes, extra arms, tools, and transformation scenes.
+
+## Privacy and technical note
+
+Your source photos and working files stay outside this public repository. Its `public-assets/` folder contains selected generated examples. In ChatGPT, the feature and API are named Pets. The installed `work-pets:create-pet` skill and its bundled scripts supply the supported sprite-sheet format and validator; `avatar-creator` guides the person-facing decisions and uses those tools. You need the Pets connection and image generation to create and add an avatar.

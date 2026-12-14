@@ -1,0 +1,4 @@
+interface:
+  display_name: "Avatar Creator"
+  short_description: "Create a personal animated avatar from a photo"
+  default_prompt: "Use $avatar-creator to make my animated avatar. Ask me for a photo if I have not attached one."

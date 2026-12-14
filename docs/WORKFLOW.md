@@ -1,6 +1,6 @@
-# Repeatable creation workflow
+# Repeatable avatar creation workflow
 
-This guide applies to the installed `work-pets:create-pet` skill, v2 format. Check that skill's version and script help before a new run because plugin updates may change arguments. The workflow has creative stages and deterministic stages. Image generation can vary across runs. Save its approved outputs as checkpoints.
+The [avatar-creator skill](../skills/avatar-creator/SKILL.md) guides this process for you. This page records the technical steps it follows through the installed `work-pets:create-pet` skill and its v2 format. Check that skill's version and script help before a new run because plugin updates may change arguments. Image generation can vary across runs. Save approved outputs as checkpoints.
 
 ## 1. Prepare references and identity
 
@@ -13,7 +13,7 @@ SKILL_DIR="$HOME/.codex/plugins/cache/openai-curated-remote/work-pets/0.1.6/skil
 RUN_DIR="work/example"
 python3 "$SKILL_DIR/scripts/prepare_pet_run.py" \
   --pet-name "Example" \
-  --description "A concise pet description." \
+  --description "A concise avatar description." \
   --pet-notes "Natural facial proportions and consistent clothing." \
   --style-preset auto \
   --output-dir "$RUN_DIR"
@@ -25,7 +25,7 @@ Run `python3 "$SKILL_DIR/scripts/prepare_pet_run.py" --help` if the installation
 
 Use `$imagegen` for the canonical base, then for each standard action strip with the canonical base and its layout guide attached. Save each generated image at the manifest output path. Work in dependency order. The action rows are idle (6), running right (8), running left (8), waving (4), jumping (5), failed (8), waiting (6), active work (6), and review (6). Active work means thinking or processing in place.
 
-After each strip, run the bundled extractor and inspector. Inspect the resulting frames at normal pet size. Confirm pose count, recognizable identity, direction, baseline, attached parts, clear background, and movement meaning. If one row fails, fix that row and keep approved rows.
+After each strip, run the bundled extractor and inspector. Inspect the resulting frames at normal avatar size. Confirm pose count, recognizable identity, direction, baseline, attached parts, clear background, and movement meaning. If one row fails, fix that row and keep approved rows.
 
 ```bash
 STATE=idle
@@ -55,9 +55,9 @@ The exact upload image must be a transparent 1536 × 2288 PNG or WebP under 20 M
 
 Render and inspect a contact sheet, nine action GIFs, an all-state preview, an idle-to-jump-to-idle preview, a look loop, and still frames. If independent reviewers are available, use the bundled blind direction sheet and verdict scripts. Show motion before upload.
 
-## 5. Create or update in Pets
+## 5. Add or update the avatar in ChatGPT
 
-For a new pet, call `prepare_pet_upload` on the exact validated file, then pass its returned `upload.upload_session_id` once to `create_pet`. Keep the returned stable pet ID. Select the new pet only when requested. Confirm its metadata and state in `list_pets`. To revise an existing pet, use the `work-pets:update-pet` skill and the existing stable ID. A sprite URL or upload session is temporary and is not the pet identity.
+For a new avatar, call `prepare_pet_upload` on the exact validated file, then pass its returned `upload.upload_session_id` once to `create_pet`. Keep the returned stable ID. Select the new avatar only when requested. Confirm its metadata and state in `list_pets`. To revise an existing avatar, use the `work-pets:update-pet` skill and its stable ID. A sprite URL or upload session is temporary and is not the avatar's identity.
 
 ## Save tokens and time
 

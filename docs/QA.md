@@ -1,6 +1,6 @@
-# Quality and test record
+# Avatar quality and test record
 
-Use this checklist for every new pet, including the yoga photograph used to test this workflow. Mark a check passed only with the named evidence. A valid atlas proves structural compatibility. Visual likeness and motion need separate review.
+Use this checklist for every new avatar, including the yoga photograph used to test this workflow. Mark a check passed only with the named evidence. A valid atlas proves structural compatibility. Visual likeness and motion need separate review.
 
 ## Test subject
 
@@ -10,10 +10,10 @@ Record the source photo privately, its SHA-256 hash, run date, skill version, im
 
 | Check | Evidence | Pass condition |
 | --- | --- | --- |
-| Canonical portrait | Full-size and pet-size previews | Face retains natural proportions and visible texture; clothing matches the source |
+| Canonical portrait | Full-size and avatar-size previews | Face retains natural proportions and visible texture; clothing matches the source |
 | Each action row | Extracted frames and row inspection JSON | Correct count, meaning, identity, connected silhouette, scale, and baseline |
 | Jump and runs | Animated previews | Visible lift and landing; alternating strides in the correct direction |
-| Look cardinals | Four-pose strip at pet size | Up, right, down, and left are unambiguous |
+| Look cardinals | Four-pose strip at avatar size | Up, right, down, and left are unambiguous |
 | Look loop | Labeled direction sheet and continuity JSON | Sixteen clockwise directions with stable registration and no reversal |
 | Final atlas | Bundled structural validation JSON | Transparent v2 dimensions, 73 populated cells, 15 empty cells, no chroma panel |
 | Final quality | `validate_pet_quality.py` JSON | `ok: true` for the exact atlas bytes |
@@ -37,4 +37,4 @@ Independent inspection of the local `outputs/yoga/contact.png` and `outputs/yoga
 
 Three independent blind reviews covered fourteen direction pairs. The combined verdict report returned `ok: true` and a review warning for one nearly downward horizontal pose. No cardinal mismatch was found. Evidence is stored locally under ignored `work/yoga/qa/`. The private source and generated art are intentionally excluded from Git.
 
-The test demonstrates that the documented workflow can build and structurally validate a new pet. It does **not** yet meet the stated facial-detail goal. The yoga pet was not uploaded. The public visual guide uses Reggae as its example. Improve the yoga source art's face scale and regenerate affected rows before treating it as a quality exemplar.
+The test demonstrates that the documented workflow can build and structurally validate a new avatar. It does **not** yet meet the stated facial-detail goal. The yoga avatar was not uploaded. The public visual guide uses Reggae as its example. Improve the yoga source art's face scale and regenerate affected rows before treating it as a quality exemplar.
