@@ -1,0 +1,7 @@
+# Personal photos, generated likenesses, manifests, prompts, and pet sprites
+/work/
+/outputs/
+*.photoslibrary/
+.DS_Store
+.env
+.env.*
