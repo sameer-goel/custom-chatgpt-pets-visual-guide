@@ -37,4 +37,4 @@ Independent inspection of the local `outputs/yoga/contact.png` and `outputs/yoga
 
 Three independent blind reviews covered fourteen direction pairs. The combined verdict report returned `ok: true` and a review warning for one nearly downward horizontal pose. No cardinal mismatch was found. Evidence is stored locally under ignored `work/yoga/qa/`. The private source and generated art are intentionally excluded from Git.
 
-The test demonstrates that the documented workflow can build and structurally validate a new pet. It does **not** yet meet the stated facial-detail goal. The yoga pet was not uploaded. The public visual guide describes this open issue and shares generated previews only. Improve the source art's face scale and regenerate affected rows before treating this as a quality exemplar.
+The test demonstrates that the documented workflow can build and structurally validate a new pet. It does **not** yet meet the stated facial-detail goal. The yoga pet was not uploaded. The public visual guide uses Reggae as its example. Improve the yoga source art's face scale and regenerate affected rows before treating it as a quality exemplar.
