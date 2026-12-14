@@ -1,16 +1,16 @@
 # From one photograph to a character that moves
 
-*A visual guide to creating a custom ChatGPT Pet, following Sami Reggae from portrait to animation.*
+*A visual guide to creating a custom ChatGPT Pet, following MYni-Reggae from portrait to animation.*
 
-**Draft status** — Sami Reggae is a working example with 73 validated frames. Its direction continuity report contains three transitions flagged for visual review. This post shares generated images. Original photographs remain private.
+**Draft status** — MYni-Reggae is a working example with 73 validated frames. Its direction continuity report contains three transitions flagged for visual review. This post shares generated images. Original photographs remain private.
 
 One portrait can suggest a character. A moving companion needs much more. It must still look like the same person while it blinks, runs, greets, pauses, reacts, and looks around. We built a repeatable workflow to make those decisions visible and to check the result before adding it to Pets.
 
 ## A glimpse of the characters
 
-| Reggae | Explorer | Commander |
+| MYni-Reggae | MYni-Explorer | MYni-Commander |
 | --- | --- | --- |
-| ![Sami Reggae in a striped cap, sunglasses and long locks](public-assets/reggae/Sami-Reggae-HD.png) | ![Sami Explorer in a brown hat and travel clothes](public-assets/explorer/Sami-Explorer.png) | ![Sami Commander wearing a fringed coat over gold armor](public-assets/commander/portrait.png) |
+| ![MYni-Reggae in a striped cap, sunglasses and long locks](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer in a brown hat and travel clothes](public-assets/explorer/Sami-Explorer.png) | ![MYni-Commander wearing a fringed coat over gold armor](public-assets/commander/portrait.png) |
 | [Blink preview](public-assets/reggae/Idle.gif) | [Motion preview](public-assets/explorer/Sami-Explorer.gif) | [Idle preview](public-assets/commander/idle.gif) |
 
 These are different looks drawn from personal photos. The face is the anchor. Eyes should stay their natural size, brows retain their shape, and skin and beard texture should remain visible. At pet size, those details are easy to lose, so the small animation frames need their own review.
@@ -20,9 +20,9 @@ These are different looks drawn from personal photos. The face is the anchor. Ey
 
 | Character | Actions and poses | Gaze directions |
 | --- | --- | --- |
-| Reggae | ![Reggae action sheet](public-assets/reggae/contact.png) | ![Reggae gaze sheet](public-assets/reggae/look.png) |
-| Explorer | ![Explorer action sheet](public-assets/explorer/contact.png) | ![Explorer gaze sheet](public-assets/explorer/look.png) |
-| Commander | ![Commander action sheet](public-assets/commander/contact.png) | ![Commander gaze sheet](public-assets/commander/look.png) |
+| MYni-Reggae | ![Reggae action sheet](public-assets/reggae/contact.png) | ![Reggae gaze sheet](public-assets/reggae/look.png) |
+| MYni-Explorer | ![Explorer action sheet](public-assets/explorer/contact.png) | ![Explorer gaze sheet](public-assets/explorer/look.png) |
+| MYni-Commander | ![Commander action sheet](public-assets/commander/contact.png) | ![Commander gaze sheet](public-assets/commander/look.png) |
 
 </details>
 
@@ -44,7 +44,7 @@ The Reggae photograph gave us a striped cap, dark sunglasses, long locks, white 
 
 The Pets v2 layout has nine action rows. Each row is generated as a separate strip, then extracted and inspected. This keeps changes local when a gesture fails.
 
-![Contact sheet showing Sami Reggae's nine actions and gaze rows](public-assets/reggae/contact.png)
+![Contact sheet showing MYni-Reggae's nine actions and gaze rows](public-assets/reggae/contact.png)
 
 | Action | What to check |
 | --- | --- |

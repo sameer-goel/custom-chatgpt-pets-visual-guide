@@ -7,7 +7,7 @@ This repository documents a repeatable way to turn a reference photograph into a
 1. Read [the creation workflow](docs/WORKFLOW.md) and [the quality checklist](docs/QA.md).
 2. Keep source photos and generated art in an ignored local `work/<pet-name>/` folder.
 3. Review the [yoga test record](docs/QA.md#yoga-test-outcome-14-december-2026). Structural validation passed, while facial likeness still needs improvement.
-4. Review the [visual blog draft](blog.md), which uses Sami Reggae as the illustrated example. The yoga test remains in the quality record.
+4. Review the [visual blog draft](blog.md), which uses MYni-Reggae as the illustrated example. The yoga test remains in the quality record.
 
 The `work-pets:create-pet` skill and its scripts are installed locally by the Pets plugin. This repository documents their use. It does not vendor them or claim that image generation can be made deterministic.
 
