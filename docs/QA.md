@@ -25,6 +25,12 @@ Record the source photo privately, its SHA-256 hash, run date, skill version, im
 
 Classify a failure as source likeness, pose meaning, frame extraction, alignment, chroma edge, look direction, or upload. Preserve passed rows and repair the smallest failing source. Regenerate an entire look row if its direction family is inconsistent. Reassemble and rerun checks after any repair. Record the observed failure and the fix. Never edit a report to convert a failing result into a pass.
 
+## Cat storyboard format check, 15 December 2026
+
+Three cat concept boards were visually useful but **NOT PET-READY**. Each was an opaque `1536x1024` RGB scene with scenery, broad wings, and free glow. The Pets v2 deliverable is a transparent `1536x2288` atlas with `192x208` cells, 73 required frames, and fifteen transparent unused cells. The boards also lacked the required nine state strips and sixteen look directions. Resizing or slicing the cinematic panels would not fix missing frames, detached effects, or inconsistent scale. No Pets preflight was claimed or run for them.
+
+A later isolated six-pose concept strip showed a better compact silhouette and real alpha, but it is also **NOT PET-READY**: it has six poses rather than the required state rows, visible pale halos around the cat, and no final-cell continuity or atlas validation. Use it only to choose the cat's canonical design and motion direction. The skill now flags cinematic boards as story references and requires a separate pet-sized pose check before animation production.
+
 ## Earlier character runs
 
 The earlier Reggae, Explorer, and Commander runs contain successful bundled quality reports, but each has direction continuity warnings and no saved independent blind direction verdicts. Treat them as examples of generated artifacts, not evidence that every review gate passed. Structural validation alone cannot establish facial likeness. Compare each native 192 × 208 frame with the supplied photo. Record any unavailable blind review as NOT TESTED.
