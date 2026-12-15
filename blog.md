@@ -10,15 +10,20 @@ Sameer's [“I and I” article](https://medium.com/@inner-intelligence.org/just
 
 ## A glimpse of the characters
 
-| MYni-Reggae | MYni-Explorer | MYni-Commander |
+| MYni-Original | MYni-Reggae | MYni-Explorer |
 | --- | --- | --- |
-| ![MYni-Reggae in a striped cap, sunglasses and long locks](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer in a brown hat and travel clothes](public-assets/explorer/Sami-Explorer.png) | ![MYni-Commander wearing a fringed coat over gold armor](public-assets/commander/portrait.png) |
-| [Blink preview](public-assets/reggae/Idle.gif) | [Motion preview](public-assets/explorer/Sami-Explorer.gif) | [Idle preview](public-assets/commander/idle.gif) |
+| ![MYni-Original in a cyan-trimmed hoodie](public-assets/original/portrait.png) | ![MYni-Reggae in a striped cap, sunglasses and long locks](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer in a brown hat and travel clothes](public-assets/explorer/Sami-Explorer.png) |
+| [Motion preview](public-assets/original/motion.gif) | [Blink preview](public-assets/reggae/Idle.gif) | [Motion preview](public-assets/explorer/Sami-Explorer.gif) |
+
+| MYni-Commander | Dr MYni | MYni-CEO |
+| --- | --- | --- |
+| ![MYni-Commander wearing a fringed coat over gold armor](public-assets/commander/portrait.png) | ![Dr MYni with six hands](public-assets/dr-myni/portrait.png) | ![MYni-CEO in a navy suit](public-assets/ceo/portrait.png) |
+| [Idle preview](public-assets/commander/idle.gif) | [Portal jump preview](public-assets/dr-myni/portal-jump.gif) | [Motion preview](public-assets/ceo/motion.gif) |
 
 These are different looks drawn from personal photos. The face is the anchor. Eyes should stay their natural size, brows retain their shape, and skin and beard texture should remain visible. At avatar size, those details are easy to lose, so the small animation frames need their own review.
 
 <details>
-<summary>Open the animation and gaze sheets for every character</summary>
+<summary>Open example animation and gaze sheets</summary>
 
 | Character | Actions and poses | Gaze directions |
 | --- | --- | --- |

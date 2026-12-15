@@ -33,10 +33,15 @@ The skill handles the production workflow. You choose what feels like you and re
 - **Costumes and character ideas:** it can plan alternate looks, tools, multiple arms, and a portal scene within the supported animation format. A lasting costume change needs a separate avatar variant.
 - **Repeatable production:** it saves approved source art, extracts and checks each animation row, assembles the final sheet, validates the exact bytes, and keeps motion previews for review. A failed row can be repaired without starting every row again.
 
-| MYni-Reggae | MYni-Explorer | MYni-Commander |
+| MYni-Original | MYni-Reggae | MYni-Explorer |
 | --- | --- | --- |
-| ![MYni-Reggae portrait](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer portrait](public-assets/explorer/Sami-Explorer.png) | ![MYni-Commander portrait](public-assets/commander/portrait.png) |
-| [Blink](public-assets/reggae/Idle.gif) | [Movement](public-assets/explorer/Sami-Explorer.gif) | [Idle](public-assets/commander/idle.gif) |
+| ![MYni-Original portrait](public-assets/original/portrait.png) | ![MYni-Reggae portrait](public-assets/reggae/Sami-Reggae-HD.png) | ![MYni-Explorer portrait](public-assets/explorer/Sami-Explorer.png) |
+| [Motion](public-assets/original/motion.gif) | [Blink](public-assets/reggae/Idle.gif) | [Movement](public-assets/explorer/Sami-Explorer.gif) |
+
+| MYni-Commander | Dr MYni | MYni-CEO |
+| --- | --- | --- |
+| ![MYni-Commander portrait](public-assets/commander/portrait.png) | ![Dr MYni portrait](public-assets/dr-myni/portrait.png) | ![MYni-CEO portrait](public-assets/ceo/portrait.png) |
+| [Idle](public-assets/commander/idle.gif) | [Portal jump](public-assets/dr-myni/portal-jump.gif) | [Motion](public-assets/ceo/motion.gif) |
 
 ## Why this exists
 
